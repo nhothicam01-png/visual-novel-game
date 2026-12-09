@@ -425,10 +425,17 @@
       "topic": "Hẹn gặp và kế hoạch",
       "path": "N4/29_hen_gap_ke_hoach_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 30,
+      "topic": "Giao tiếp tổng hợp",
+      "path": "N4/30_giao_tiep_tong_hop_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 59,
-  "remaining_file_count": 91,
+  "completed_file_count": 60,
+  "remaining_file_count": 90,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
