@@ -768,10 +768,17 @@
       "topic": "Trường học và lớp học",
       "path": "N2/18_truong_hoc_lop_hoc_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 19,
+      "topic": "Công việc và văn phòng",
+      "path": "N2/19_cong_viec_van_phong_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 108,
-  "remaining_file_count": 42,
+  "completed_file_count": 109,
+  "remaining_file_count": 41,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
