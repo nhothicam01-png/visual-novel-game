@@ -82,10 +82,17 @@
       "topic": "Nhà hàng và gọi món",
       "path": "N5/10_nha_hang_goi_mon_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 11,
+      "topic": "Mua sắm và thanh toán",
+      "path": "N5/11_mua_sam_thanh_toan_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 10,
-  "remaining_file_count": 140,
+  "completed_file_count": 11,
+  "remaining_file_count": 139,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -96,6 +103,7 @@
     "Chủ đề 07 N5 đã được tạo và xác minh sau khi tải lại từ GitHub; có 25 mục từ kèm câu ví dụ và cách đọc.",
     "Chủ đề 08 N5 đã được tạo và xác minh bằng cách tải lại file từ GitHub; 25 mục từ có đủ 12 trường.",
     "Chủ đề 09 N5 đã được tạo và xác minh; 25 mục từ có đủ 12 trường.",
-    "Chủ đề 10 N5 đã được tạo và xác minh; 25 mục từ có đủ 12 trường."
+    "Chủ đề 10 N5 đã được tạo và xác minh; 25 mục từ có đủ 12 trường.",
+    "Chủ đề 11 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại."
   ]
 }
