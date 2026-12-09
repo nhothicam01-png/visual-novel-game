@@ -761,10 +761,17 @@
       "topic": "Du lịch và khách sạn",
       "path": "N2/17_du_lich_khach_san_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 18,
+      "topic": "Trường học và lớp học",
+      "path": "N2/18_truong_hoc_lop_hoc_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 107,
-  "remaining_file_count": 43,
+  "completed_file_count": 108,
+  "remaining_file_count": 42,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
