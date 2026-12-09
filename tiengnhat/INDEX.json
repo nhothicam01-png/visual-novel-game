@@ -285,10 +285,17 @@
       "topic": "Ăn uống và thực phẩm",
       "path": "N4/09_an_uong_thuc_pham_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 10,
+      "topic": "Nhà hàng và gọi món",
+      "path": "N4/10_nha_hang_goi_mon_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 39,
-  "remaining_file_count": 111,
+  "completed_file_count": 40,
+  "remaining_file_count": 110,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
