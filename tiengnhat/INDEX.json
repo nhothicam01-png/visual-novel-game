@@ -579,10 +579,17 @@
       "topic": "Điện thoại và Internet nâng cao",
       "path": "N3/21_dien_thoai_internet_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 22,
+      "topic": "Sở thích và giải trí nâng cao",
+      "path": "N3/22_so_thich_giai_tri_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 81,
-  "remaining_file_count": 69,
+  "completed_file_count": 82,
+  "remaining_file_count": 68,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -617,6 +624,7 @@
     "N3 chủ đề 18 – Trường học và lớp học nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
     "N3 chủ đề 19 – Công việc và văn phòng nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
     "N3 chủ đề 20 – Bạn bè và các mối quan hệ nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
-    "N3 chủ đề 21 – Điện thoại và Internet nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc."
+    "N3 chủ đề 21 – Điện thoại và Internet nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc.",
+    "N3 chủ đề 22 – Sở thích và giải trí nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc."
   ]
 }
