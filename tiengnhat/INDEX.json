@@ -488,10 +488,17 @@
       "topic": "Nhà cửa và đồ dùng nâng cao",
       "path": "N3/08_nha_cua_do_dung_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 9,
+      "topic": "Ăn uống và thực phẩm nâng cao",
+      "path": "N3/09_an_uong_thuc_pham_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 68,
-  "remaining_file_count": 82,
+  "completed_file_count": 69,
+  "remaining_file_count": 81,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
