@@ -432,10 +432,17 @@
       "topic": "Giao tiếp tổng hợp",
       "path": "N4/30_giao_tiep_tong_hop_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 1,
+      "topic": "Chào hỏi và giao tiếp nâng cao",
+      "path": "N3/01_chao_hoi_giao_tiep_nang_cao_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 60,
-  "remaining_file_count": 90,
+  "completed_file_count": 61,
+  "remaining_file_count": 89,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
