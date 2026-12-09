@@ -747,10 +747,17 @@
       "topic": "Địa điểm và phương hướng",
       "path": "N2/15_dia_diem_phuong_huong_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 16,
+      "topic": "Giao thông và phương tiện",
+      "path": "N2/16_giao_thong_phuong_tien_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 105,
-  "remaining_file_count": 45,
+  "completed_file_count": 106,
+  "remaining_file_count": 44,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
