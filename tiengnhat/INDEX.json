@@ -544,10 +544,17 @@
       "topic": "Giao thông và phương tiện nâng cao",
       "path": "N3/16_giao_thong_phuong_tien_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 17,
+      "topic": "Du lịch và khách sạn nâng cao",
+      "path": "N3/17_du_lich_khach_san_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 76,
-  "remaining_file_count": 74,
+  "completed_file_count": 77,
+  "remaining_file_count": 73,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
