@@ -180,10 +180,17 @@
       "topic": "Lời nhờ và yêu cầu",
       "path": "N5/24_loi_nho_yeu_cau_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 25,
+      "topic": "Xin phép và từ chối",
+      "path": "N5/25_xin_phep_tu_choi_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 24,
-  "remaining_file_count": 126,
+  "completed_file_count": 25,
+  "remaining_file_count": 125,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -208,6 +215,7 @@
     "N5 chủ đề 21 – Điện thoại và Internet: đã tạo 25 mục từ vựng, xác minh JSON và cấu trúc dữ liệu.",
     "N5 chủ đề 22 – Sở thích và giải trí: 25 mục; JSON và schema đã được xác minh.",
     "N5 chủ đề 23 – Cảm xúc và tính cách: 25 mục; JSON và cấu trúc đã được xác minh.",
-    "N5 chủ đề 24 – Lời nhờ và yêu cầu: 25 mục; JSON và schema đã xác minh."
+    "N5 chủ đề 24 – Lời nhờ và yêu cầu: 25 mục; JSON và schema đã xác minh.",
+    "N5 chủ đề 25 – Xin phép và từ chối: 25 mục; JSON và schema đã xác minh."
   ]
 }
