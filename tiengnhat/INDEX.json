@@ -229,10 +229,17 @@
       "topic": "Chào hỏi và tạm biệt",
       "path": "N4/01_chao_hoi_tam_biet_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 2,
+      "topic": "Giới thiệu bản thân",
+      "path": "N4/02_gioi_thieu_ban_than_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 31,
-  "remaining_file_count": 119,
+  "completed_file_count": 32,
+  "remaining_file_count": 118,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
