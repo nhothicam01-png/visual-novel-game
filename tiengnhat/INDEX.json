@@ -663,10 +663,17 @@
       "topic": "Gia đình và người thân",
       "path": "N2/03_gia_dinh_nguoi_than_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 4,
+      "topic": "Quốc gia và ngôn ngữ",
+      "path": "N2/04_quoc_gia_ngon_ngu_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 93,
-  "remaining_file_count": 57,
+  "completed_file_count": 94,
+  "remaining_file_count": 56,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
