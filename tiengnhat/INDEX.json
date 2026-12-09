@@ -1048,10 +1048,17 @@
       "topic": "So sánh và miêu tả",
       "path": "N1/28_so_sanh_mieu_ta_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 29,
+      "topic": "Giải quyết vấn đề và xử lý tình huống",
+      "vocabulary_count": 25,
+      "path": "N1/29_giai_quyet_van_de_xu_ly_tinh_huong_N1.json"
     }
   ],
-  "completed_file_count": 148,
-  "remaining_file_count": 2,
+  "completed_file_count": 149,
+  "remaining_file_count": 1,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
