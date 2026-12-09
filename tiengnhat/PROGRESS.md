@@ -11,7 +11,6 @@
 
 Lưu ý: JLPT không công bố danh sách từ vựng chính thức đầy đủ theo cấp độ; cấp độ trong bộ dữ liệu là phân loại biên soạn tham khảo.
 
-
-Cập nhật 2026-12-09: Hoàn thành N4 chủ đề 16 – Giao thông và phương tiện (25 mục). Tổng tiến độ: 46/150 file; còn 104 file thuộc N4–N1.ng hướng (25 mục). Tổng tiến độ: 46/150 file; còn 104 file thuộc N4–N1.
-
 Last update: 2026-12-09 — Completed N4 topic 16 (Giao thông và phương tiện).
+
+Cập nhật 2026-12-09: Hoàn thành N4 chủ đề 16 – Giao thông và phương tiện (25 mục). Tổng tiến độ: 46/150 file; còn 104 file thuộc N4–N1.
