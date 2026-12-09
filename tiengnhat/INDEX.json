@@ -691,10 +691,17 @@
       "topic": "Hoạt động hằng ngày",
       "path": "N2/07_hoat_dong_hang_ngay_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 8,
+      "topic": "Nhà cửa và đồ dùng",
+      "path": "N2/08_nha_cua_do_dung_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 97,
-  "remaining_file_count": 53,
+  "completed_file_count": 98,
+  "remaining_file_count": 52,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
