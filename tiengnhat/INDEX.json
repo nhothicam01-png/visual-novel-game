@@ -502,10 +502,17 @@
       "topic": "Nhà hàng và gọi món nâng cao",
       "path": "N3/10_nha_hang_goi_mon_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 11,
+      "topic": "Mua sắm và thanh toán nâng cao",
+      "path": "N3/11_mua_sam_thanh_toan_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 70,
-  "remaining_file_count": 80,
+  "completed_file_count": 71,
+  "remaining_file_count": 79,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
