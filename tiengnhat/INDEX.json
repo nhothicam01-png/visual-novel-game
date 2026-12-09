@@ -845,10 +845,17 @@
       "topic": "Hẹn gặp và kế hoạch",
       "path": "N2/29_hen_gap_ke_hoach_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 30,
+      "topic": "Tình huống giao tiếp tổng hợp",
+      "path": "N2/30_tinh_huong_giao_tiep_tong_hop_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 119,
-  "remaining_file_count": 31,
+  "completed_file_count": 120,
+  "remaining_file_count": 30,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
