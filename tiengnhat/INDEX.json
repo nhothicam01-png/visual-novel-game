@@ -509,10 +509,17 @@
       "topic": "Mua sắm và thanh toán nâng cao",
       "path": "N3/11_mua_sam_thanh_toan_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 12,
+      "topic": "Quần áo và phụ kiện nâng cao",
+      "path": "N3/12_quan_ao_phu_kien_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 71,
-  "remaining_file_count": 79,
+  "completed_file_count": 72,
+  "remaining_file_count": 78,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
