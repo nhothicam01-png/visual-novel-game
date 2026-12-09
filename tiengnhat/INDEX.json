@@ -817,10 +817,17 @@
       "topic": "Xin phép và từ chối",
       "path": "N2/25_xin_phep_tu_choi_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 26,
+      "topic": "Xin lỗi và cảm ơn",
+      "path": "N2/26_xin_loi_cam_on_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 115,
-  "remaining_file_count": 35,
+  "completed_file_count": 116,
+  "remaining_file_count": 34,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
