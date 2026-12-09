@@ -2,15 +2,15 @@
 
 - Prompt gốc: [MASTER_PROMPT_JAPANESE_N5_N1_150_JSON.txt](MASTER_PROMPT_JAPANESE_N5_N1_150_JSON.txt)
 - Mục tiêu: 150 file JSON (30 chủ đề × 5 cấp độ), 25–35 mục từ mỗi file.
-- Đã tạo và xác minh: 96/150 file.
+- Đã tạo và xác minh: 97/150 file.
 - Đợt hiện tại: N2.
 - Hoàn thành các chủ đề N5: 01–30 (mỗi file 25 mục từ).
 - Cần rà soát tính đa dạng hội thoại ở chủ đề 01.
-- Đang thực hiện N2; đã hoàn thành chủ đề 01–06. Còn 54 file N2–N1.
+- Đang thực hiện N2; đã hoàn thành chủ đề 01–07. Còn 53 file N2–N1.
 - ZIP: Chưa tạo; sẽ tạo sau khi đủ 150 file và kiểm tra toàn bộ.
 
 Lưu ý: JLPT không công bố danh sách từ vựng chính thức đầy đủ theo cấp độ; cấp độ trong bộ dữ liệu là phân loại biên soạn tham khảo.
 
-Last update: 2026-12-09 — Completed N2 topic 06 (Ngày tháng và thời gian).
-Cập nhật 2026-12-09: Hoàn thành N2 chủ đề 06; tổng cộng 96/150 file đã được tạo và xác minh.
+Last update: 2026-12-09 — Completed N2 topic 07 (Hoạt động hằng ngày).
+Cập nhật 2026-12-09: Hoàn thành N2 chủ đề 07; tổng cộng 97/150 file đã được tạo và xác minh.
 - N3: hoàn thành; N2: đang thực hiện; N1: chưa bắt đầu.
