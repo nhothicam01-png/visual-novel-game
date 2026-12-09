@@ -292,10 +292,17 @@
       "topic": "Nhà hàng và gọi món",
       "path": "N4/10_nha_hang_goi_mon_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 11,
+      "topic": "Mua sắm và thanh toán",
+      "path": "N4/11_mua_sam_thanh_toan_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 40,
-  "remaining_file_count": 110,
+  "completed_file_count": 41,
+  "remaining_file_count": 109,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
