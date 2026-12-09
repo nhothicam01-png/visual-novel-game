@@ -523,10 +523,17 @@
       "topic": "Cơ thể và sức khỏe nâng cao",
       "path": "N3/13_co_the_suc_khoe_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 14,
+      "topic": "Thời tiết và mùa nâng cao",
+      "path": "N3/14_thoi_tiet_mua_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 73,
-  "remaining_file_count": 77,
+  "completed_file_count": 74,
+  "remaining_file_count": 76,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
