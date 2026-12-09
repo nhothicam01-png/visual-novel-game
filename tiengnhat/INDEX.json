@@ -726,10 +726,17 @@
       "topic": "Quần áo và phụ kiện",
       "path": "N2/12_quan_ao_phu_kien_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 13,
+      "topic": "Cơ thể và sức khỏe",
+      "path": "N2/13_co_the_suc_khoe_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 102,
-  "remaining_file_count": 48,
+  "completed_file_count": 103,
+  "remaining_file_count": 47,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
