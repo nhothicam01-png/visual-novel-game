@@ -600,10 +600,17 @@
       "topic": "Lời nhờ và yêu cầu nâng cao",
       "path": "N3/24_loi_nho_yeu_cau_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 25,
+      "topic": "Xin phép và từ chối nâng cao",
+      "path": "N3/25_xin_phep_tu_choi_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 84,
-  "remaining_file_count": 66,
+  "completed_file_count": 85,
+  "remaining_file_count": 65,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -641,6 +648,7 @@
     "N3 chủ đề 21 – Điện thoại và Internet nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc.",
     "N3 chủ đề 22 – Sở thích và giải trí nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc.",
     "N3 chủ đề 23 – Cảm xúc và tính cách nâng cao: 25 mục; JSON/schema và phiên âm hội thoại đã được xác minh sau khi tải lại.",
-    "N3 chủ đề 24 – Lời nhờ và yêu cầu nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
+    "N3 chủ đề 24 – Lời nhờ và yêu cầu nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
+    "N3 chủ đề 25 – Xin phép và từ chối nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
   ]
 }
