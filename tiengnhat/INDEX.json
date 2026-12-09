@@ -1,0 +1,31 @@
+{
+  "project": "JAPANESE_COMPLETE_N5_N1",
+  "status": "in_progress",
+  "scope": {
+    "topics_total": 30,
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ],
+    "files_target": 150
+  },
+  "completed_files": [
+    {
+      "level": "N5",
+      "topic_number": 1,
+      "topic": "Chào hỏi và tạm biệt",
+      "path": "N5/01_chao_hoi_tam_biet_N5.json",
+      "vocabulary_count": 25
+    }
+  ],
+  "completed_file_count": 1,
+  "remaining_file_count": 149,
+  "notes": [
+    "Đợt 1 (N5) được thực hiện trước theo prompt.",
+    "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
+    "JLPT level là phân loại biên soạn tham khảo, không phải danh sách từ vựng chính thức do JLPT công bố."
+  ]
+}
