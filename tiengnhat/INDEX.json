@@ -782,10 +782,17 @@
       "topic": "Bạn bè và các mối quan hệ",
       "path": "N2/20_ban_be_moi_quan_he_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 21,
+      "topic": "Điện thoại và Internet",
+      "path": "N2/21_dien_thoai_internet_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 110,
-  "remaining_file_count": 40,
+  "completed_file_count": 111,
+  "remaining_file_count": 39,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
