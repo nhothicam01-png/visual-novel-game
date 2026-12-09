@@ -68,10 +68,17 @@
       "topic": "Nhà cửa và đồ dùng",
       "path": "N5/08_nha_cua_do_dung_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 9,
+      "topic": "Ăn uống và thực phẩm",
+      "path": "N5/09_an_uong_thuc_pham_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 8,
-  "remaining_file_count": 142,
+  "completed_file_count": 9,
+  "remaining_file_count": 141,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -80,6 +87,7 @@
     "Chủ đề 03–05 N5 đã được tạo với 25 mục từ mỗi file; các file có đủ trường hội thoại và dữ liệu đọc/nghĩa.",
     "Chủ đề 06 N5 đã được tạo, kiểm tra JSON hợp lệ và xác minh 25 mục từ sau khi tải lại từ GitHub.",
     "Chủ đề 07 N5 đã được tạo và xác minh sau khi tải lại từ GitHub; có 25 mục từ kèm câu ví dụ và cách đọc.",
-    "Chủ đề 08 N5 đã được tạo và xác minh bằng cách tải lại file từ GitHub; 25 mục từ có đủ 12 trường."
+    "Chủ đề 08 N5 đã được tạo và xác minh bằng cách tải lại file từ GitHub; 25 mục từ có đủ 12 trường.",
+    "Chủ đề 09 N5 đã được tạo và xác minh; 25 mục từ có đủ 12 trường."
   ]
 }
