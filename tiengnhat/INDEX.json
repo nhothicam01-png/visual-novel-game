@@ -145,10 +145,17 @@
       "topic": "Công việc và văn phòng",
       "path": "N5/19_cong_viec_van_phong_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 20,
+      "topic": "Bạn bè và các mối quan hệ",
+      "path": "N5/20_ban_be_moi_quan_he_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 19,
-  "remaining_file_count": 131,
+  "completed_file_count": 20,
+  "remaining_file_count": 130,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -168,6 +175,7 @@
     "Chủ đề 16 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại đủ 6 trường.",
     "Chủ đề 17 N5 đã được tạo, kiểm tra cấu trúc và sửa lỗi phiên âm ví dụ ở mục 泊まる.",
     "Chủ đề 18 N5 đã được tạo và xác minh khi tải lại từ GitHub; 25 mục từ đủ 12 trường, hội thoại đủ 6 trường.",
-    "Chủ đề 19 N5 đã được tạo và xác minh; đã sửa chính tả Romaji của 給料 thành kyuuryou."
+    "Chủ đề 19 N5 đã được tạo và xác minh; đã sửa chính tả Romaji của 給料 thành kyuuryou.",
+    "Chủ đề 20 N5 đã được tạo, tải lại xác minh và sửa Romaji ví dụ 後輩."
   ]
 }
