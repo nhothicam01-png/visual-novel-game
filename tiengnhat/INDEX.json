@@ -712,10 +712,17 @@
       "topic": "Nhà hàng và gọi món",
       "path": "N2/10_nha_hang_goi_mon_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 11,
+      "topic": "Mua sắm và thanh toán",
+      "path": "N2/11_mua_sam_thanh_toan_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 100,
-  "remaining_file_count": 50,
+  "completed_file_count": 101,
+  "remaining_file_count": 49,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -762,6 +769,7 @@
     "N3 chủ đề 30 – Giao tiếp tổng hợp nâng cao: tạo đủ 25 mục; JSON và schema đã được xác minh sau khi tải lại từ GitHub. Hoàn tất 30 chủ đề cấp độ N3.",
     "N2 chủ đề 01 – Chào hỏi và tạm biệt nâng cao: tạo đủ 25 mục; JSON và schema đã được xác minh sau khi tải lại từ GitHub.",
     "N2 chủ đề 09 – Ăn uống và thực phẩm: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
-    "N2 chủ đề 10 – Nhà hàng và gọi món: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
+    "N2 chủ đề 10 – Nhà hàng và gọi món: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
+    "N2 chủ đề 11 – Mua sắm và thanh toán: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
   ]
 }
