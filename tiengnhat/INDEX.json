@@ -54,16 +54,24 @@
       "topic": "Ngày tháng và thời gian",
       "path": "N5/06_ngay_thang_thoi_gian_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 7,
+      "topic": "Hoạt động hằng ngày",
+      "path": "N5/07_hoat_dong_hang_ngay_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 6,
-  "remaining_file_count": 144,
+  "completed_file_count": 7,
+  "remaining_file_count": 143,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
     "JLPT level là phân loại biên soạn tham khảo, không phải danh sách từ vựng chính thức do JLPT công bố.",
     "Chủ đề 02 N5 đã được tạo và kiểm tra cấu trúc JSON; mỗi mục có hội thoại riêng.",
     "Chủ đề 03–05 N5 đã được tạo với 25 mục từ mỗi file; các file có đủ trường hội thoại và dữ liệu đọc/nghĩa.",
-    "Chủ đề 06 N5 đã được tạo, kiểm tra JSON hợp lệ và xác minh 25 mục từ sau khi tải lại từ GitHub."
+    "Chủ đề 06 N5 đã được tạo, kiểm tra JSON hợp lệ và xác minh 25 mục từ sau khi tải lại từ GitHub.",
+    "Chủ đề 07 N5 đã được tạo và xác minh sau khi tải lại từ GitHub; có 25 mục từ kèm câu ví dụ và cách đọc."
   ]
 }
