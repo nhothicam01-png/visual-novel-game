@@ -908,10 +908,17 @@
       "topic": "Nhà cửa và đồ dùng",
       "path": "N1/08_nha_cua_do_dung_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 9,
+      "topic": "Thực phẩm",
+      "path": "N1/09_thuc_pham_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 128,
-  "remaining_file_count": 22,
+  "completed_file_count": 129,
+  "remaining_file_count": 21,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
