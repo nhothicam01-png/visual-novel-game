@@ -208,10 +208,17 @@
       "topic": "So sánh và miêu tả",
       "path": "N5/28_so_sanh_mieu_ta_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 29,
+      "topic": "Hẹn gặp và kế hoạch",
+      "path": "N5/29_hen_gap_ke_hoach_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 28,
-  "remaining_file_count": 122,
+  "completed_file_count": 29,
+  "remaining_file_count": 121,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -240,6 +247,7 @@
     "N5 chủ đề 25 – Xin phép và từ chối: 25 mục; JSON và schema đã xác minh.",
     "N5 chủ đề 26 – Xin lỗi và cảm ơn: 25 mục; JSON và schema đã xác minh.",
     "N5 chủ đề 27 – Hỏi đáp thông tin: 25 mục; JSON và schema đã xác minh.",
-    "N5 chủ đề 28 – So sánh và miêu tả: 25 mục; JSON và schema đã xác minh."
+    "N5 chủ đề 28 – So sánh và miêu tả: 25 mục; JSON và schema đã xác minh.",
+    "N5 chủ đề 29 – Hẹn gặp và kế hoạch: 25 mục; JSON và schema đã xác minh."
   ]
 }
