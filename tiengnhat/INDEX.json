@@ -460,10 +460,17 @@
       "topic": "Quốc gia và ngôn ngữ nâng cao",
       "path": "N3/04_quoc_gia_ngon_ngu_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 5,
+      "topic": "Số đếm và số lượng nâng cao",
+      "path": "N3/05_so_dem_so_luong_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 64,
-  "remaining_file_count": 86,
+  "completed_file_count": 65,
+  "remaining_file_count": 85,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
