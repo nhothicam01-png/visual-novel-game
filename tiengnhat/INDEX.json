@@ -124,10 +124,17 @@
       "topic": "Giao thông và phương tiện",
       "path": "N5/16_giao_thong_phuong_tien_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 17,
+      "topic": "Du lịch và khách sạn",
+      "path": "N5/17_du_lich_khach_san_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 16,
-  "remaining_file_count": 134,
+  "completed_file_count": 17,
+  "remaining_file_count": 133,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -144,6 +151,7 @@
     "Chủ đề 13 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
     "Chủ đề 14 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
     "Chủ đề 15 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
-    "Chủ đề 16 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại đủ 6 trường."
+    "Chủ đề 16 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại đủ 6 trường.",
+    "Chủ đề 17 N5 đã được tạo, kiểm tra cấu trúc và sửa lỗi phiên âm ví dụ ở mục 泊まる."
   ]
 }
