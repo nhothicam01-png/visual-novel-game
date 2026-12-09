@@ -355,10 +355,17 @@
       "topic": "Công việc và văn phòng",
       "path": "N4/19_cong_viec_van_phong_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 20,
+      "topic": "Bạn bè và các mối quan hệ",
+      "path": "N4/20_ban_be_moi_quan_he_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 49,
-  "remaining_file_count": 101,
+  "completed_file_count": 50,
+  "remaining_file_count": 100,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
