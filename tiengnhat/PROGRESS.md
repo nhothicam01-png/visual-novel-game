@@ -11,6 +11,6 @@
 
 Lưu ý: JLPT không công bố danh sách từ vựng chính thức đầy đủ theo cấp độ; cấp độ trong bộ dữ liệu là phân loại biên soạn tham khảo.
 
-Last update: 2026-12-10 — Completed N1 topic 29 (Giải quyết vấn đề và xử lý tình huống).
+Last update: 2026-12-10 — Completed N1 topic 29 (Hẹn gặp và kế hoạch).
 Cập nhật 2026-12-10: Đã tạo và xác minh 149/150 file JSON; còn 1 file.
 - N3: hoàn thành; N2: hoàn thành; N1: đang thực hiện.
