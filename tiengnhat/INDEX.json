@@ -656,10 +656,17 @@
       "topic": "Giới thiệu bản thân nâng cao",
       "path": "N2/02_gioi_thieu_ban_than_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 3,
+      "topic": "Gia đình và người thân",
+      "path": "N2/03_gia_dinh_nguoi_than_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 92,
-  "remaining_file_count": 58,
+  "completed_file_count": 93,
+  "remaining_file_count": 57,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
