@@ -873,10 +873,17 @@
       "topic": "Gia đình và các mối quan hệ",
       "path": "N1/03_gia_dinh_moi_quan_he_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 4,
+      "topic": "Quốc gia và ngôn ngữ",
+      "path": "N1/04_quoc_gia_ngon_ngu_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 123,
-  "remaining_file_count": 27,
+  "completed_file_count": 124,
+  "remaining_file_count": 26,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
