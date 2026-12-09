@@ -1,0 +1,589 @@
+{
+  "metadata": {
+    "id": "JP_29_N1",
+    "topic_number": 29,
+    "topic": "Giải quyết vấn đề và xử lý tình huống",
+    "topic_en": "Problem Solving and Crisis Management",
+    "jlpt_level": "N1",
+    "language": "Japanese",
+    "target_learners": "Vietnamese learners",
+    "vocabulary_count": 25
+  },
+  "vocabulary": [
+    {
+      "id": "JP_29_N1_001",
+      "japanese": "打開策",
+      "romaji": "dakaisaku",
+      "hiragana": "だかいさく",
+      "katakana": "",
+      "kanji": "打開策",
+      "english": "solution; breakthrough",
+      "vietnamese": "giải pháp đột phá",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "行き詰まった交渉を前進させるための新しい解決方法。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "この問題の打開策を一緒に考えましょう。",
+          "romaji": "Kono mondai no dakaisaku o issho ni kangaemashou.",
+          "hiragana": "このもんだいのだかいさくをいっしょにかんがえましょう。",
+          "english": "Let's think together about a breakthrough for this problem.",
+          "vietnamese": "Chúng ta hãy cùng tìm giải pháp tháo gỡ vấn đề này."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_002",
+      "japanese": "抜本的",
+      "romaji": "bapponteki",
+      "hiragana": "ばっぽんてき",
+      "katakana": "",
+      "kanji": "抜本的",
+      "english": "drastic; fundamental",
+      "vietnamese": "triệt để, căn bản",
+      "word_type": "Adjective",
+      "jlpt_level": "N1",
+      "usage_note": "表面的な修正ではなく、根本から大きく改める様子。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "抜本的な制度改革が必要です。",
+          "romaji": "Bapponteki na seido kaikaku ga hitsuyou desu.",
+          "hiragana": "ばっぽんてきなせいどかいかくがひつようです。",
+          "english": "Fundamental institutional reform is necessary.",
+          "vietnamese": "Cần cải cách thể chế một cách triệt để."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_003",
+      "japanese": "根本原因",
+      "romaji": "konpon gen'in",
+      "hiragana": "こんぽんげんいん",
+      "katakana": "",
+      "kanji": "根本原因",
+      "english": "root cause",
+      "vietnamese": "nguyên nhân cốt lõi",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "問題を引き起こした最も基本的な原因。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "再発を防ぐには根本原因を特定すべきです。",
+          "romaji": "Saihatsu o fusegu ni wa konpon gen'in o tokutei subeki desu.",
+          "hiragana": "さいはつをふせぐにはこんぽんげんいんをとくていすべきです。",
+          "english": "We should identify the root cause to prevent recurrence.",
+          "vietnamese": "Để ngăn tái diễn, cần xác định nguyên nhân cốt lõi."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_004",
+      "japanese": "応急処置",
+      "romaji": "oukyuu shochi",
+      "hiragana": "おうきゅうしょち",
+      "katakana": "",
+      "kanji": "応急処置",
+      "english": "first aid; temporary measure",
+      "vietnamese": "biện pháp xử lý tạm thời; sơ cứu",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "本格的な対応までの間に行う一時的な処置。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "まず応急処置をして、専門家に連絡してください。",
+          "romaji": "Mazu oukyuu shochi o shite, senmonka ni renraku shite kudasai.",
+          "hiragana": "まずおうきゅうしょちをして、せんもんかにれんらくしてください。",
+          "english": "Apply a temporary measure first, then contact a specialist.",
+          "vietnamese": "Trước tiên hãy xử lý tạm thời rồi liên hệ chuyên gia."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_005",
+      "japanese": "暫定措置",
+      "romaji": "zantei sochi",
+      "hiragana": "ざんていそち",
+      "katakana": "",
+      "kanji": "暫定措置",
+      "english": "provisional measure",
+      "vietnamese": "biện pháp tạm thời",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "正式な決定が出るまで一時的に実施する対応。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "正式決定まで、この暫定措置を続けます。",
+          "romaji": "Seishiki kettei made, kono zantei sochi o tsuzukemasu.",
+          "hiragana": "せいしきけっていまで、このざんていそちをつづけます。",
+          "english": "We will continue this provisional measure until a formal decision is made.",
+          "vietnamese": "Chúng tôi sẽ duy trì biện pháp tạm thời này cho đến khi có quyết định chính thức."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_006",
+      "japanese": "再発防止",
+      "romaji": "saihatsu boushi",
+      "hiragana": "さいはつぼうし",
+      "katakana": "",
+      "kanji": "再発防止",
+      "english": "prevention of recurrence",
+      "vietnamese": "ngăn ngừa tái diễn",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "同じ問題や事故が再び起きないようにすること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "原因を分析し、再発防止策を徹底します。",
+          "romaji": "Gen'in o bunseki shi, saihatsu boushi saku o tettei shimasu.",
+          "hiragana": "げんいんをぶんせきし、さいはつぼうしさくをてっていします。",
+          "english": "We will analyze the cause and thoroughly implement recurrence-prevention measures.",
+          "vietnamese": "Chúng tôi sẽ phân tích nguyên nhân và triệt để thực hiện biện pháp ngăn tái diễn."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_007",
+      "japanese": "収拾",
+      "romaji": "shuushuu",
+      "hiragana": "しゅうしゅう",
+      "katakana": "",
+      "kanji": "収拾",
+      "english": "bringing under control",
+      "vietnamese": "thu xếp, ổn định tình hình",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "混乱した状況を落ち着かせ、まとまりをつけること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "関係者の協力で事態の収拾を図りました。",
+          "romaji": "Kankeisha no kyouryoku de jitai no shuushuu o hakarimashita.",
+          "hiragana": "かんけいしゃのきょうりょくでじたいのしゅうしゅうをはかりました。",
+          "english": "We worked to bring the situation under control with the parties' cooperation.",
+          "vietnamese": "Chúng tôi đã phối hợp các bên để ổn định tình hình."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_008",
+      "japanese": "収束",
+      "romaji": "shuusoku",
+      "hiragana": "しゅうそく",
+      "katakana": "",
+      "kanji": "収束",
+      "english": "convergence; subsiding",
+      "vietnamese": "lắng xuống, kết thúc",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "混乱や対立などが次第に落ち着いて終わりに向かうこと。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "協議を重ねた結果、対立はようやく収束しました。",
+          "romaji": "Kyougi o kasaneta kekka, tairitsu wa youyaku shuusoku shimashita.",
+          "hiragana": "きょうぎをかさねたけっか、たいりつはようやくしゅうそくしました。",
+          "english": "After repeated discussions, the conflict finally subsided.",
+          "vietnamese": "Sau nhiều lần thảo luận, mâu thuẫn cuối cùng cũng lắng xuống."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_009",
+      "japanese": "打ち切る",
+      "romaji": "uchikiru",
+      "hiragana": "うちきる",
+      "katakana": "",
+      "kanji": "打切",
+      "english": "to terminate; to cut short",
+      "vietnamese": "chấm dứt, đình chỉ",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "継続中の計画や交渉などを途中で終わらせる。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "採算が合わないため、計画を打ち切りました。",
+          "romaji": "Saisan ga awanai tame, keikaku o uchikirimashita.",
+          "hiragana": "さいさんがあわないため、けいかくをうちきりました。",
+          "english": "We terminated the plan because it was not profitable.",
+          "vietnamese": "Chúng tôi đã chấm dứt kế hoạch vì không có lãi."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_010",
+      "japanese": "見合わせる",
+      "romaji": "miawaseru",
+      "hiragana": "みあわせる",
+      "katakana": "",
+      "kanji": "見合",
+      "english": "to suspend; to postpone",
+      "vietnamese": "tạm hoãn, đình lại",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "状況を考慮して、予定していた行動を一時的にやめる。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "安全が確認できるまで出荷を見合わせます。",
+          "romaji": "Anzen ga kakunin dekiru made shukka o miawasemasu.",
+          "hiragana": "あんぜんがかくにんできるまでしゅっかをみあわせます。",
+          "english": "We will suspend shipments until safety is confirmed.",
+          "vietnamese": "Chúng tôi sẽ tạm ngừng xuất hàng cho đến khi xác nhận an toàn."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_011",
+      "japanese": "覆す",
+      "romaji": "kutsugaesu",
+      "hiragana": "くつがえす",
+      "katakana": "",
+      "kanji": "覆",
+      "english": "to overturn; to reverse",
+      "vietnamese": "lật ngược, đảo ngược",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "決定や予想、従来の考えなどを反対の状態に変える。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "新たな証拠がこれまでの判断を覆しました。",
+          "romaji": "Aratana shouko ga kore made no handan o kutsugaeshimashita.",
+          "hiragana": "あらたなしょうこがこれまでのはんだんをくつがえしました。",
+          "english": "New evidence overturned the previous judgment.",
+          "vietnamese": "Bằng chứng mới đã đảo ngược phán đoán trước đó."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_012",
+      "japanese": "食い止める",
+      "romaji": "kuitomeru",
+      "hiragana": "くいとめる",
+      "katakana": "",
+      "kanji": "食止",
+      "english": "to stop; to contain",
+      "vietnamese": "ngăn chặn, kìm hãm",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "悪い状況がさらに広がったり進んだりするのを防ぐ。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "被害の拡大を食い止める必要があります。",
+          "romaji": "Higai no kakudai o kuitomeru hitsuyou ga arimasu.",
+          "hiragana": "ひがいのかくだいをくいとめるひつようがあります。",
+          "english": "We need to prevent the damage from spreading.",
+          "vietnamese": "Cần ngăn thiệt hại lan rộng hơn."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_013",
+      "japanese": "食い違う",
+      "romaji": "kuichigau",
+      "hiragana": "くいちがう",
+      "katakana": "",
+      "kanji": "食違",
+      "english": "to differ; to be inconsistent",
+      "vietnamese": "không khớp, bất nhất",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "説明や意見、記録などが互いに一致しない。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "双方の説明が食い違っているため、事実確認が必要です。",
+          "romaji": "Souhou no setsumei ga kuichigatte iru tame, jijitsu kakunin ga hitsuyou desu.",
+          "hiragana": "そうほうのせつめいがくいちがっているため、じじつかくにんがひつようです。",
+          "english": "Because the two accounts differ, we need to verify the facts.",
+          "vietnamese": "Do lời trình bày của hai bên không khớp, cần xác minh sự thật."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_014",
+      "japanese": "行き詰まる",
+      "romaji": "ikizumaru",
+      "hiragana": "いきづまる",
+      "katakana": "",
+      "kanji": "行詰",
+      "english": "to reach an impasse",
+      "vietnamese": "rơi vào bế tắc",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "計画や交渉などが進まなくなり、解決の方法が見えなくなる。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "資金不足でプロジェクトが行き詰まっています。",
+          "romaji": "Shikin busoku de purojekuto ga ikizumatte imasu.",
+          "hiragana": "しきんぶそくでぷろじぇくとがいきづまっています。",
+          "english": "The project has reached an impasse due to a lack of funds.",
+          "vietnamese": "Dự án đang bế tắc do thiếu vốn."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_015",
+      "japanese": "打開する",
+      "romaji": "dakai suru",
+      "hiragana": "だかいする",
+      "katakana": "",
+      "kanji": "打開",
+      "english": "to break through; to resolve",
+      "vietnamese": "khai thông, tháo gỡ",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "困難な状態から抜け出し、状況を前進させる。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "第三者を交えて、膠着状態を打開しましょう。",
+          "romaji": "Daisansha o majiete, kouchaku joutai o dakai shimashou.",
+          "hiragana": "だいさんしゃをまじえて、こうちゃくじょうたいをだかいしましょう。",
+          "english": "Let's bring in a third party to break the deadlock.",
+          "vietnamese": "Hãy mời bên thứ ba tham gia để tháo gỡ thế bế tắc."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_016",
+      "japanese": "折衷案",
+      "romaji": "secchuuan",
+      "hiragana": "せっちゅうあん",
+      "katakana": "",
+      "kanji": "折衷案",
+      "english": "compromise proposal",
+      "vietnamese": "phương án dung hòa",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "対立する複数の意見のよい点を取り入れた案。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "両者の希望を反映した折衷案を提示しました。",
+          "romaji": "Ryou sha no kibou o han'ei shita secchuuan o teiji shimashita.",
+          "hiragana": "りょうしゃのきぼうをはんえいしたせっちゅうあんをていじしました。",
+          "english": "We presented a compromise proposal reflecting both parties' wishes.",
+          "vietnamese": "Chúng tôi đã đưa ra phương án dung hòa phản ánh mong muốn của cả hai bên."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_017",
+      "japanese": "妥協点",
+      "romaji": "dakyouten",
+      "hiragana": "だきょうてん",
+      "katakana": "",
+      "kanji": "妥協点",
+      "english": "point of compromise",
+      "vietnamese": "điểm thỏa hiệp",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "互いに譲り合って合意できる部分。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "感情的にならず、現実的な妥協点を探りましょう。",
+          "romaji": "Kanjouteki ni narazu, genjitsuteki na dakyouten o sagurimashou.",
+          "hiragana": "かんじょうてきにならず、げんじつてきなだきょうてんをさぐりましょう。",
+          "english": "Let's seek a realistic compromise without becoming emotional.",
+          "vietnamese": "Hãy tìm điểm thỏa hiệp thực tế, đừng để cảm xúc chi phối."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_018",
+      "japanese": "譲歩",
+      "romaji": "jouho",
+      "hiragana": "じょうほ",
+      "katakana": "",
+      "kanji": "譲歩",
+      "english": "concession",
+      "vietnamese": "sự nhượng bộ",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "対立を解消するため、自分の主張の一部を引き下げること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "双方が少しずつ譲歩すれば合意に近づけます。",
+          "romaji": "Souhou ga sukoshi zutsu jouho sureba goui ni chikazukemasu.",
+          "hiragana": "そうほうがすこしずつじょうほすればごういにちかづけます。",
+          "english": "If both sides make small concessions, they can approach an agreement.",
+          "vietnamese": "Nếu cả hai bên cùng nhượng bộ từng chút, họ có thể tiến gần đến thỏa thuận."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_019",
+      "japanese": "妨げる",
+      "romaji": "samatageru",
+      "hiragana": "さまたげる",
+      "katakana": "",
+      "kanji": "妨",
+      "english": "to hinder; to obstruct",
+      "vietnamese": "cản trở, gây trở ngại",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "物事の進行や実現を難しくする。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "情報不足が迅速な判断を妨げています。",
+          "romaji": "Jouhou busoku ga jinsoku na handan o samatゲています。",
+          "hiragana": "じょうほうぶそくがじんそくなはんだんをさまたげています。",
+          "english": "Insufficient information is hindering prompt decisions.",
+          "vietnamese": "Thiếu thông tin đang cản trở việc đưa ra quyết định nhanh chóng."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_020",
+      "japanese": "阻む",
+      "romaji": "habamu",
+      "hiragana": "はばむ",
+      "katakana": "",
+      "kanji": "阻",
+      "english": "to block; to prevent",
+      "vietnamese": "ngăn cản",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "進行や達成を妨害して、それ以上進めないようにする。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "予算の制約が計画の実現を阻んでいます。",
+          "romaji": "Yosan no seiyaku ga keikaku no jitsugen o habande imasu.",
+          "hiragana": "よさんのせいやくがけいかくのじつげんをはばんでいます。",
+          "english": "Budget constraints are blocking the plan's implementation.",
+          "vietnamese": "Hạn chế ngân sách đang cản trở việc thực hiện kế hoạch."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_021",
+      "japanese": "対処",
+      "romaji": "taisho",
+      "hiragana": "たいしょ",
+      "katakana": "",
+      "kanji": "対処",
+      "english": "dealing with; coping",
+      "vietnamese": "đối phó, xử lý",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "問題や状況に応じて適切な行動を取ること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "苦情には迅速かつ誠実に対処してください。",
+          "romaji": "Kujou ni wa jinsoku katsu seijitsu ni taisho shite kudasai.",
+          "hiragana": "くじょうにはじんそくかつせいじつにたいしょしてください。",
+          "english": "Please handle complaints promptly and sincerely.",
+          "vietnamese": "Vui lòng xử lý khiếu nại nhanh chóng và chân thành."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_022",
+      "japanese": "講じる",
+      "romaji": "koujiru",
+      "hiragana": "こうじる",
+      "katakana": "",
+      "kanji": "講",
+      "english": "to take (measures)",
+      "vietnamese": "đưa ra, thi hành (biện pháp)",
+      "word_type": "Verb",
+      "jlpt_level": "N1",
+      "usage_note": "対策や手段を考え、実際に実行する。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "被害を最小限に抑える措置を講じました。",
+          "romaji": "Higai o saishougen ni osaeru sochi o koujimashita.",
+          "hiragana": "ひがいをさいしょうげんにおさえるそちをこうじました。",
+          "english": "We took measures to minimize the damage.",
+          "vietnamese": "Chúng tôi đã triển khai biện pháp giảm thiểu thiệt hại."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_023",
+      "japanese": "是正",
+      "romaji": "zeisei",
+      "hiragana": "ぜせい",
+      "katakana": "",
+      "kanji": "是正",
+      "english": "correction; rectification",
+      "vietnamese": "sự chấn chỉnh, khắc phục",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "誤りや不適切な状態を正しい状態に改めること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "監査で指摘された問題点を速やかに是正します。",
+          "romaji": "Kansa de shiteki sareta mondaiten o sumiyaka ni zeisei shimasu.",
+          "hiragana": "かんさでしてきされたもんだいてんをすみやかにぜせいします。",
+          "english": "We will promptly correct the issues identified in the audit.",
+          "vietnamese": "Chúng tôi sẽ nhanh chóng khắc phục các vấn đề được chỉ ra trong cuộc kiểm toán."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_024",
+      "japanese": "検証",
+      "romaji": "kenshou",
+      "hiragana": "けんしょう",
+      "katakana": "",
+      "kanji": "検証",
+      "english": "verification; validation",
+      "vietnamese": "kiểm chứng, xác minh",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "事実や仮説が正しいかどうか、資料や実験で確かめること。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "対策の効果を三か月後に検証する予定です。",
+          "romaji": "Taisaku no kouka o sankagetsu go ni kenshou suru yotei desu.",
+          "hiragana": "たいさくのこうかをさんかげつごにけんしょうするよていです。",
+          "english": "We plan to verify the effectiveness of the measures in three months.",
+          "vietnamese": "Chúng tôi dự định kiểm chứng hiệu quả của các biện pháp sau ba tháng."
+        }
+      ]
+    },
+    {
+      "id": "JP_29_N1_025",
+      "japanese": "再考",
+      "romaji": "saikou",
+      "hiragana": "さいこう",
+      "katakana": "",
+      "kanji": "再考",
+      "english": "reconsideration",
+      "vietnamese": "sự xem xét lại",
+      "word_type": "Noun",
+      "jlpt_level": "N1",
+      "usage_note": "決定や意見をもう一度考え直すこと。",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "japanese": "新しい資料を踏まえて、計画を再考してください。",
+          "romaji": "Atarashii shiryou o fumaete, keikaku o saikou shite kudasai.",
+          "hiragana": "あたらしいしりょうをふまえて、けいかくをさいこうしてください。",
+          "english": "Please reconsider the plan in light of the new materials.",
+          "vietnamese": "Vui lòng xem xét lại kế hoạch dựa trên tài liệu mới."
+        }
+      ]
+    }
+  ]
+}
