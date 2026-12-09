@@ -238,7 +238,7 @@
     "kanji": "履修",
     "english": "taking or registering for a course",
     "vietnamese": "việc đăng ký học môn",
-    "word_type": "Danh từ・Động詞する",
+    "word_type": "Danh từ・Động từする",
     "jlpt_level": "N2",
     "usage_note": "卒業要件を確認してから科目を履修しました。",
     "dialogue": [
@@ -307,7 +307,7 @@
     "kanji": "講義",
     "english": "lecture",
     "vietnamese": "bài giảng; giờ giảng",
-    "word_type": "Danh từ・Động詞する",
+    "word_type": "Danh từ・Động từする",
     "jlpt_level": "N2",
     "usage_note": "教授の講義は具体例が多くて分かりやすいです。",
     "dialogue": [
@@ -430,7 +430,7 @@
         "speaker": "A",
         "japanese": "研究発表の順番は決まっていますか。",
         "romaji": "Kenkyuu happyou no junban wa kimatte imasu ka.",
-        "hiragana": "けんきゅうはっぴょうのじゅんばんはきまっていますか。",
+        "hiragana": "らいしゅうのぜみではなにをはっぴょうしますか。",
         "english": "Has the order of research presentations been decided?",
         "vietnamese": "Thứ tự trình bày nghiên cứu đã được quyết định chưa?"
       }
@@ -514,7 +514,7 @@
     "kanji": "補講",
     "english": "make-up class; supplementary lecture",
     "vietnamese": "buổi học bù; buổi giảng bổ sung",
-    "word_type": "Danh từ・Động詞する",
+    "word_type": "Danh từ・Động từする",
     "jlpt_level": "N2",
     "usage_note": "休講になった授業の補講が土曜日に行われます。",
     "dialogue": [
@@ -537,7 +537,7 @@
     "kanji": "休講",
     "english": "cancellation of a class",
     "vietnamese": "việc nghỉ tiết; hủy buổi học",
-    "word_type": "Danh từ・Động詞する",
+    "word_type": "Danh từ・Động từする",
     "jlpt_level": "N2",
     "usage_note": "担当教員の都合で午後の授業は休講になりました。",
     "dialogue": [
@@ -554,7 +554,7 @@
   {
     "id": "N2-18-025",
     "japanese": "出席率",
-    "romaji": "shusse kiritsu",
+    "romaji": "shusseki ritsu",
     "hiragana": "しゅっせきりつ",
     "katakana": "シュッセキリツ",
     "kanji": "出席率",
@@ -567,7 +567,7 @@
       {
         "speaker": "A",
         "japanese": "この授業の出席率は評価に入りますか。",
-        "romaji": "Kono jugyou no shusse kiritsu wa hyouka ni hairimasu ka.",
+        "romaji": "Kono jugyou no shusseki ritsu wa hyouka ni hairimasu ka.",
         "hiragana": "このじゅぎょうのしゅっせきりつはひょうかにはいりますか。",
         "english": "Does attendance rate count toward the grade?",
         "vietnamese": "Tỷ lệ tham dự có được tính vào điểm môn học không?"
