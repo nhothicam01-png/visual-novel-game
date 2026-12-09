@@ -684,10 +684,17 @@
       "topic": "Ngày tháng và thời gian",
       "path": "N2/06_ngay_thang_thoi_gian_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 7,
+      "topic": "Hoạt động hằng ngày",
+      "path": "N2/07_hoat_dong_hang_ngay_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 96,
-  "remaining_file_count": 54,
+  "completed_file_count": 97,
+  "remaining_file_count": 53,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
