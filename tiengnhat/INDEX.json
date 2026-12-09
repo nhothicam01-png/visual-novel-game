@@ -26,14 +26,36 @@
       "topic": "Giới thiệu bản thân",
       "path": "N5/02_gioi_thieu_ban_than_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 3,
+      "topic": "Gia đình và người thân",
+      "path": "N5/03_gia_dinh_nguoi_than_N5.json",
+      "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 4,
+      "topic": "Quốc gia và ngôn ngữ",
+      "path": "N5/04_quoc_gia_ngon_ngu_N5.json",
+      "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 5,
+      "topic": "Số đếm và số lượng",
+      "path": "N5/05_so_dem_so_luong_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 2,
-  "remaining_file_count": 148,
+  "completed_file_count": 5,
+  "remaining_file_count": 145,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
     "JLPT level là phân loại biên soạn tham khảo, không phải danh sách từ vựng chính thức do JLPT công bố.",
-    "Chủ đề 02 N5 đã được tạo và kiểm tra cấu trúc JSON; mỗi mục có hội thoại riêng."
+    "Chủ đề 02 N5 đã được tạo và kiểm tra cấu trúc JSON; mỗi mục có hội thoại riêng.",
+    "Chủ đề 03–05 N5 đã được tạo với 25 mục từ mỗi file; các file có đủ trường hội thoại và dữ liệu đọc/nghĩa."
   ]
 }
