@@ -257,10 +257,17 @@
       "topic": "Số đếm và số lượng",
       "path": "N4/05_so_dem_so_luong_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 6,
+      "topic": "Ngày tháng và thời gian",
+      "path": "N4/06_ngay_thang_thoi_gian_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 35,
-  "remaining_file_count": 115,
+  "completed_file_count": 36,
+  "remaining_file_count": 114,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
