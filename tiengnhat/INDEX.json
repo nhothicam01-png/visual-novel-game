@@ -957,10 +957,17 @@
       "topic": "Địa điểm và phương hướng",
       "path": "N1/15_dia_diem_phuong_huong_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 16,
+      "topic": "Giao thông",
+      "path": "N1/16_giao_thong_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 135,
-  "remaining_file_count": 15,
+  "completed_file_count": 136,
+  "remaining_file_count": 14,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -1012,6 +1019,7 @@
     "N2 chủ đề 12 – Quần áo và phụ kiện: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
     "N1 chủ đề 13 – Cơ thể và sức khỏe: tạo đủ 25 mục từ; JSON và schema đã được xác minh sau khi tải lại từ GitHub.",
     "N1 chủ đề 14 – Thời tiết và mùa: tạo đủ 25 mục từ; JSON và schema đã được xác minh sau khi tải lại từ GitHub.",
-    "N1 chủ đề 15 – Địa điểm và phương hướng: tạo đủ 25 mục từ; JSON và schema đã được xác minh sau khi tải lại từ GitHub."
+    "N1 chủ đề 15 – Địa điểm và phương hướng: tạo đủ 25 mục từ; JSON và schema đã được xác minh sau khi tải lại từ GitHub.",
+    "N1 chủ đề 16 – Giao thông: tạo đủ 25 mục từ vựng; JSON và schema đã được xác minh sau khi tải lại từ GitHub."
   ]
 }
