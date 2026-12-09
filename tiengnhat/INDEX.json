@@ -215,10 +215,17 @@
       "topic": "Hẹn gặp và kế hoạch",
       "path": "N5/29_hen_gap_ke_hoach_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 30,
+      "topic": "Giao tiếp tổng hợp",
+      "path": "N5/30_giao_tiep_tong_hop_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 29,
-  "remaining_file_count": 121,
+  "completed_file_count": 30,
+  "remaining_file_count": 120,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -248,6 +255,7 @@
     "N5 chủ đề 26 – Xin lỗi và cảm ơn: 25 mục; JSON và schema đã xác minh.",
     "N5 chủ đề 27 – Hỏi đáp thông tin: 25 mục; JSON và schema đã xác minh.",
     "N5 chủ đề 28 – So sánh và miêu tả: 25 mục; JSON và schema đã xác minh.",
-    "N5 chủ đề 29 – Hẹn gặp và kế hoạch: 25 mục; JSON và schema đã xác minh."
+    "N5 chủ đề 29 – Hẹn gặp và kế hoạch: 25 mục; JSON và schema đã xác minh.",
+    "N5 chủ đề 30 – Giao tiếp tổng hợp: 25 mục; JSON và schema đã xác minh. Hoàn tất 30 chủ đề cấp độ N5."
   ]
 }
