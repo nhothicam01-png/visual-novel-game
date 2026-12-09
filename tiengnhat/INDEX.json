@@ -439,10 +439,17 @@
       "topic": "Chào hỏi và giao tiếp nâng cao",
       "path": "N3/01_chao_hoi_giao_tiep_nang_cao_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 2,
+      "topic": "Giới thiệu bản thân nâng cao",
+      "path": "N3/02_gioi_thieu_ban_than_nang_cao_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 61,
-  "remaining_file_count": 89,
+  "completed_file_count": 62,
+  "remaining_file_count": 88,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
