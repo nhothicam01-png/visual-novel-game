@@ -978,10 +978,17 @@
       "topic": "Trường học",
       "path": "N1/18_truong_hoc_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 19,
+      "topic": "Công việc và văn phòng",
+      "path": "N1/19_cong_viec_van_phong_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 138,
-  "remaining_file_count": 12,
+  "completed_file_count": 139,
+  "remaining_file_count": 11,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
