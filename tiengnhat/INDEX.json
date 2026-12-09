@@ -642,10 +642,17 @@
       "topic": "Giao tiếp tổng hợp nâng cao",
       "path": "N3/30_giao_tiep_tong_hop_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N2",
+      "topic_number": 1,
+      "topic": "Chào hỏi và tạm biệt nâng cao",
+      "path": "N2/01_chao_hoi_tam_biet_N2.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 90,
-  "remaining_file_count": 60,
+  "completed_file_count": 91,
+  "remaining_file_count": 59,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -689,6 +696,7 @@
     "N3 chủ đề 27 – Hỏi đáp thông tin nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
     "N3 chủ đề 28 – So sánh và miêu tả nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
     "N3 chủ đề 29 – Hẹn gặp và kế hoạch nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
-    "N3 chủ đề 30 – Giao tiếp tổng hợp nâng cao: tạo đủ 25 mục; JSON và schema đã được xác minh sau khi tải lại từ GitHub. Hoàn tất 30 chủ đề cấp độ N3."
+    "N3 chủ đề 30 – Giao tiếp tổng hợp nâng cao: tạo đủ 25 mục; JSON và schema đã được xác minh sau khi tải lại từ GitHub. Hoàn tất 30 chủ đề cấp độ N3.",
+    "N2 chủ đề 01 – Chào hỏi và tạm biệt nâng cao: tạo đủ 25 mục; JSON và schema đã được xác minh sau khi tải lại từ GitHub."
   ]
 }
