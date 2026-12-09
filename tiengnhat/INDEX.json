@@ -628,10 +628,17 @@
       "topic": "So sánh và miêu tả nâng cao",
       "path": "N3/28_so_sanh_mieu_ta_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 29,
+      "topic": "Hẹn gặp và kế hoạch nâng cao",
+      "path": "N3/29_hen_gap_ke_hoach_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 88,
-  "remaining_file_count": 62,
+  "completed_file_count": 89,
+  "remaining_file_count": 61,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -673,6 +680,7 @@
     "N3 chủ đề 25 – Xin phép và từ chối nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
     "N3 chủ đề 26 – Xin lỗi và cảm ơn nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
     "N3 chủ đề 27 – Hỏi đáp thông tin nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
-    "N3 chủ đề 28 – So sánh và miêu tả nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
+    "N3 chủ đề 28 – So sánh và miêu tả nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub.",
+    "N3 chủ đề 29 – Hẹn gặp và kế hoạch nâng cao: tạo đủ 25 mục; JSON và cấu trúc đã được xác minh sau khi tải lại từ GitHub."
   ]
 }
