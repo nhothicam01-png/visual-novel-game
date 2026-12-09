@@ -929,10 +929,17 @@
       "topic": "Mua sắm",
       "path": "N1/11_mua_sam_N1.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 12,
+      "topic": "Quần áo",
+      "path": "N1/12_quan_ao_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 131,
-  "remaining_file_count": 19,
+  "completed_file_count": 132,
+  "remaining_file_count": 18,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
