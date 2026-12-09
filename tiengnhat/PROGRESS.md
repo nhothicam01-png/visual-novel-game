@@ -2,7 +2,7 @@
 
 - Prompt gốc: [MASTER_PROMPT_JAPANESE_N5_N1_150_JSON.txt](MASTER_PROMPT_JAPANESE_N5_N1_150_JSON.txt)
 - Mục tiêu: 150 file JSON (30 chủ đề × 5 cấp độ), 25–35 mục từ mỗi file.
-- Đã tạo và xác minh: 50/150 file.
+- Đã tạo và xác minh: 51/150 file.
 - Đợt hiện tại: N4.
 - Hoàn thành các chủ đề N5: 01–30 (mỗi file 25 mục từ).
 - Cần rà soát tính đa dạng hội thoại ở chủ đề 01.
@@ -12,4 +12,5 @@
 Lưu ý: JLPT không công bố danh sách từ vựng chính thức đầy đủ theo cấp độ; cấp độ trong bộ dữ liệu là phân loại biên soạn tham khảo.
 
 Last update: 2026-12-09 — Completed N4 topic 20 (Bạn bè và các mối quan hệ).
-Cập nhật 2026-12-09: Hoàn thành N4 chủ đề 20 – Bạn bè và các mối quan hệ (25 mục). Tổng tiến độ: 50/150 file; còn 100 file.
+Cập nhật 2026-12-09: Hoàn thành N4 chủ đề 20 – Bạn bè và các mối quan hệ (25 mục). Tổng tiến độ: 51/150 file; còn 100 file.
+- N3, N2, N1: chưa bắt đầu.
