@@ -320,10 +320,17 @@
       "topic": "Thời tiết và mùa",
       "path": "N4/14_thoi_tiet_mua_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 15,
+      "topic": "Địa điểm và phương hướng",
+      "path": "N4/15_dia_diem_phuong_huong_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 44,
-  "remaining_file_count": 106,
+  "completed_file_count": 45,
+  "remaining_file_count": 105,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
