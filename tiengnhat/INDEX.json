@@ -572,10 +572,17 @@
       "topic": "Bạn bè và các mối quan hệ nâng cao",
       "path": "N3/20_ban_be_moi_quan_he_N3.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N3",
+      "topic_number": 21,
+      "topic": "Điện thoại và Internet nâng cao",
+      "path": "N3/21_dien_thoai_internet_N3.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 80,
-  "remaining_file_count": 70,
+  "completed_file_count": 81,
+  "remaining_file_count": 69,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -609,6 +616,7 @@
     "N5 chủ đề 30 – Giao tiếp tổng hợp: 25 mục; JSON và schema đã xác minh. Hoàn tất 30 chủ đề cấp độ N5.",
     "N3 chủ đề 18 – Trường học và lớp học nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
     "N3 chủ đề 19 – Công việc và văn phòng nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
-    "N3 chủ đề 20 – Bạn bè và các mối quan hệ nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub."
+    "N3 chủ đề 20 – Bạn bè và các mối quan hệ nâng cao: đã tạo 25 mục từ vựng và xác minh JSON/schema sau khi tải lại từ GitHub.",
+    "N3 chủ đề 21 – Điện thoại và Internet nâng cao: tạo đủ 25 mục, xác minh JSON và cấu trúc."
   ]
 }
