@@ -411,10 +411,17 @@
       "topic": "Hỏi đáp thông tin",
       "path": "N4/27_hoi_dap_thong_tin_N4.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N4",
+      "topic_number": 28,
+      "topic": "So sánh và miêu tả",
+      "path": "N4/28_so_sanh_mieu_ta_N4.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 57,
-  "remaining_file_count": 93,
+  "completed_file_count": 58,
+  "remaining_file_count": 92,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
