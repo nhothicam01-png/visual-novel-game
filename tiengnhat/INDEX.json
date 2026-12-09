@@ -103,10 +103,17 @@
       "topic": "Cơ thể và sức khỏe",
       "path": "N5/13_co_the_suc_khoe_N5.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N5",
+      "topic_number": 14,
+      "topic": "Thời tiết và mùa",
+      "path": "N5/14_thoi_tiet_mua_N5.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 13,
-  "remaining_file_count": 137,
+  "completed_file_count": 14,
+  "remaining_file_count": 136,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
@@ -120,6 +127,7 @@
     "Chủ đề 10 N5 đã được tạo và xác minh; 25 mục từ có đủ 12 trường.",
     "Chủ đề 11 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
     "Chủ đề 12 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
-    "Chủ đề 13 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại."
+    "Chủ đề 13 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại.",
+    "Chủ đề 14 N5 đã được tạo và xác minh bằng cách tải lại từ GitHub; 25 mục từ có đủ 12 trường và hội thoại."
   ]
 }
