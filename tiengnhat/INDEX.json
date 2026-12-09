@@ -852,10 +852,17 @@
       "topic": "Tình huống giao tiếp tổng hợp",
       "path": "N2/30_tinh_huong_giao_tiep_tong_hop_N2.json",
       "vocabulary_count": 25
+    },
+    {
+      "level": "N1",
+      "topic_number": 1,
+      "topic": "Chào hỏi và tạm biệt",
+      "path": "N1/01_chao_hoi_tam_biet_N1.json",
+      "vocabulary_count": 25
     }
   ],
-  "completed_file_count": 120,
-  "remaining_file_count": 30,
+  "completed_file_count": 121,
+  "remaining_file_count": 29,
   "notes": [
     "Đợt 1 (N5) được thực hiện trước theo prompt.",
     "Các file chỉ được đánh dấu hoàn thành sau khi có dữ liệu thực tế và kiểm tra JSON.",
